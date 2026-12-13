@@ -1,0 +1,11 @@
+# Environnement virtuel et caches Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Tous les modèles lourds au format .keras (dans models/, backend/, hf-detection-casque/, etc.)
+*.keras
+
+# Le dataset brut Roboflow
+data/bike-helmet-detection-2vdjo-v1/
